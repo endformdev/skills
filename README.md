@@ -19,7 +19,7 @@ You can also call the skill directly with `/endform`.
 
 The plugin adds the remote Endform MCP server at `https://endform.dev/mcp`. Run `/mcp` in Claude Code and sign in with your Endform account. You choose all your organizations or a single one when you connect.
 
-Endform also has a local MCP server that can debug a test live in your checkout. See the [MCP server docs](https://endform.dev/docs/reference/mcp-server) to add it.
+Endform also has a local MCP server that can debug a test live in your checkout. See the [MCP server docs](https://endform.dev/docs/surfaces/mcp-server) to add it.
 
 ## Data and privacy
 
