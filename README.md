@@ -76,7 +76,7 @@ The Codex and VS Code plugins add it for you. To add it in Claude Code:
 claude mcp add --transport stdio --scope local endform -- npx -y endform@latest mcp
 ```
 
-For Cursor and other agents, see the [MCP server docs](https://endform.dev/docs/reference/mcp-server).
+For Cursor and other agents, see the [MCP server docs](https://endform.dev/docs/surfaces/mcp-server).
 
 ### Remote
 
