@@ -42,7 +42,7 @@ The steps below cover what `setup` leaves to you, such as writing a first suite,
 
 ## Requirements
 
-- Playwright in TypeScript or JavaScript, one of the latest three minor versions. Node 22 or newer locally.
+- Playwright in TypeScript or JavaScript, one of the latest three minor versions. Node 22.15 or newer locally.
 - Each test must set up what it needs itself, and not depend on an earlier test to do it. With `fullyParallel: true`, every test runs on a separate machine. With `fullyParallel: false`, every file runs on a separate machine, and its tests run in order. When a test fails, the retry runs only that test, not the tests before it. To share setup between tests in a file, use `beforeAll` or a worker fixture.
 - Each test is limited to 4 minutes, each file to 15 minutes when `fullyParallel` is false.
 - `.only()` and `.fail()` are not supported.
