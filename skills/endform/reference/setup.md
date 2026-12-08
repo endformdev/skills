@@ -33,7 +33,7 @@ The steps below cover what `setup` leaves to you, such as writing a first suite,
 4. Some suites need an Endform config for one of these reasons. Endform transfers imported files and the environment variables tests reference automatically, so do not add one up front. Add the narrowest setting that fixes an observed failure. `npx endform@latest test --debug --organization-id <organization-id>` shows which files and environment variables are sent to the runners:
    - a test reads files without importing them: `additionalFiles` (globs).
    - a test needs environment variables it does not reference through `process.env`: `environmentVariables` (regexes).
-   - the tests target a localhost server that is not started through `webServer`: `proxyNetworkHosts: ["<loopback>"]`, which sends that traffic through the local machine.
+   - the tests target a localhost server that is neither started through `webServer` nor the `baseURL` host, such as an API on a second port: `proxyNetworkHosts: ["<loopback>"]`, which sends that traffic through the local machine. Endform already proxies a `baseURL` on `localhost` without it.
    - tests fail or time out under load because the target cannot handle many tests at once, such as a local server, a staging database, or a payment sandbox: `concurrentTestLimits`, for example `[{ scope: "within-suite-run", limit: 40 }]`, or with `label: "tag:@checkout"` to limit only the tests that hit the bottleneck.
    - To add a setting, use the repository's existing Endform config, in this directory or a parent up to the repository root.
    - Convert a legacy `endform.jsonc` or `endform.json` with `npx endform@latest migrate-config` first, since a new `endform.config.ts` next to it silently replaces it.
