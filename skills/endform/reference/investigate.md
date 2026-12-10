@@ -66,7 +66,7 @@ Filter to failures and keep limits small. Summarize an error to its first meanin
 
 1. Find the pattern with `analytics`: when the test started failing or retrying, on which branches, and in which projects. A test that passes only after retries (`testRun.testAttemptsCount > 1`) is flaky; one that fails on every run since a commit is broken.
 2. Read the evidence with `samples`: the error message and location of each attempt. The same error on every attempt points at one cause; changing errors point at timing or shared state. Failures that appear only when many tests run at once point at load, see [Limit concurrency](#limit-concurrency).
-3. See what the failing attempt did with `test-attempt inspect` and `step`, and compare it with its reference run. If that does not explain it, reproduce it in a live test, see [live-test.md](live-test.md): pause before the failing step and inspect the page.
+3. See what the failing attempt did with `test-attempt inspect` and `step`, and compare it with its reference run. If you want to verify behavior autonomously from a checkpoint in the test, see [verify.md](verify.md).
 4. Fix the test or the app. Wait for what the test needs instead of adding `page.waitForTimeout()` or `force: true`: use web-first assertions such as `await expect(page.getByRole("button", { name: "Pay" })).toBeEnabled()`, which retry until they pass, wait for a request with `page.waitForResponse()`, and find elements by role, label, or text instead of CSS selectors.
 5. Check the fix on Endform. The repeats run in parallel, so this takes about as long as one run:
 

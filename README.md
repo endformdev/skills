@@ -2,7 +2,7 @@
 
 [Endform](https://endform.dev) runs your existing Playwright suite in parallel, up to 10x faster, and helps you keep it healthy as it grows.
 
-This plugin adds the `endform` skill and the Endform MCP server to Claude Code. The skill lets Claude run your tests on Endform and find failing, flaky, and slow tests. It can then fix or quarantine them, or debug a test step by step in a live test.
+This plugin adds the `endform` skill and the Endform MCP server to Claude Code. The skill lets Claude run your tests on Endform and find failing, flaky, and slow tests. It can then fix or quarantine them, or run autonomous AI verification checks from Playwright checkpoints.
 
 ## Use
 
@@ -19,7 +19,7 @@ You can also call the skill directly with `/endform`.
 
 The plugin adds the remote Endform MCP server at `https://endform.dev/mcp`. Run `/mcp` in Claude Code and sign in with your Endform account. You choose all your organizations or a single one when you connect.
 
-Endform also has a local MCP server that can debug a test live in your checkout. See the [MCP server docs](https://endform.dev/docs/surfaces/mcp-server) to add it.
+Endform also has a local MCP server that can run suites and autonomous verification checks against your local checkout. See the [MCP server docs](https://endform.dev/docs/surfaces/mcp-server) to add it.
 
 ## Data and privacy
 
