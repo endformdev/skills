@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "endform",
-  "description": "Endform runs your existing Playwright suite in parallel, up to 10x faster, and helps you keep it healthy as it grows. This plugin lets your agent run your tests on Endform and find failing, flaky, and slow tests, then fix or quarantine them or debug a test step by step.",
+  "description": "Endform runs your existing Playwright suite in parallel, up to 10x faster, and helps you keep it healthy as it grows. This plugin lets your agent run your tests on Endform and find failing, flaky, and slow tests, then fix or quarantine them or verify user flows in a remote browser.",
   "author": {
     "name": "Endform",
     "url": "https://endform.dev"
@@ -22,7 +22,7 @@
       "interface": {
         "displayName": "Endform",
         "shortDescription": "Run and fix Playwright tests",
-        "longDescription": "Endform runs your existing Playwright suite in parallel, up to 10x faster, and helps you keep it healthy as it grows. This plugin lets your agent run your tests on Endform and find failing, flaky, and slow tests, then fix or quarantine them or debug a test step by step. It also adds the Endform MCP server, so your agent can query your test runs and debug failing tests.",
+        "longDescription": "Endform runs your existing Playwright suite in parallel, up to 10x faster, and helps you keep it healthy as it grows. This plugin lets your agent run your tests on Endform and find failing, flaky, and slow tests, then fix or quarantine them or verify user flows in a remote browser. It also adds the Endform MCP server, so your agent can query your test runs and debug failing tests.",
         "developerName": "Endform",
         "category": "Developer Tools",
         "capabilities": ["Read", "Write"],

@@ -1,7 +1,7 @@
 {
   "name": "endform",
   "displayName": "Endform",
-  "description": "Endform runs your existing Playwright suite in parallel, up to 10x faster, and helps you keep it healthy as it grows. This plugin lets your agent run your tests on Endform and find failing, flaky, and slow tests, then fix or quarantine them or debug a test step by step.",
+  "description": "Endform runs your existing Playwright suite in parallel, up to 10x faster, and helps you keep it healthy as it grows. This plugin lets your agent run your tests on Endform and find failing, flaky, and slow tests, then fix or quarantine them or verify user flows in a remote browser.",
   "author": {
     "name": "Endform",
     "url": "https://endform.dev"

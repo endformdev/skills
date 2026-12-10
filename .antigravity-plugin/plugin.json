@@ -3,7 +3,7 @@
   "name": "endform",
   "displayName": "Endform",
   "version": "0.1.0",
-  "description": "Run your Playwright suite on Endform, then find and fix failing, flaky, and slow tests or debug a test step by step.",
+  "description": "Run your Playwright suite on Endform, then find and fix failing, flaky, and slow tests or verify user flows in a remote browser.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Set up Endform and run our e2e tests",

@@ -2,7 +2,7 @@
 
 [Endform](https://endform.dev) runs your existing Playwright suite in parallel, up to 10x faster, and helps you keep it healthy as it grows.
 
-The `endform` skill lets your agent run your tests on Endform and find failing, flaky, and slow tests. It can then fix or quarantine them, or debug a test step by step in a live test.
+The `endform` skill lets your agent run your tests on Endform and find failing, flaky, and slow tests. It can then fix or quarantine them, or run autonomous AI verification checks from Playwright checkpoints.
 
 ## Install
 
@@ -66,7 +66,7 @@ The Endform MCP server lets your agent query your test runs and debug failing te
 | Best for            | Coding agents working in your repository        | Agents that can't run local commands, such as claude.ai |
 | Sign-in             | `npx endform@latest login` or `ENDFORM_API_KEY` | Your Endform account, in the browser                    |
 | Organizations       | Any you can access                              | All of yours, or one you choose when you connect        |
-| Live test debugging | Yes                                             | No, it needs your local checkout                        |
+| Verify & suite runs | Yes                                             | No, it needs your local checkout                        |
 
 ### Local
 
@@ -122,7 +122,7 @@ Your agent may run the [Endform CLI from npm](https://www.npmjs.com/package/endf
 
 ```
 skills/endform/SKILL.md      The skill: when to use Endform and which reference to read
-skills/endform/reference/    The reference the skill reads for each task: setup, CI, investigating tests, live tests
+skills/endform/reference/    The reference the skill reads for each task: setup, CI, investigating tests, verify
 plugin.json                  Plugin manifest for Codex, GitHub Copilot, VS Code, and Cursor
 mcp.json                     MCP server for those agents
 .agents/plugins/             Marketplace for Codex
