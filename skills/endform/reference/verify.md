@@ -2,8 +2,6 @@
 
 `endform verify` runs one or more autonomous AI verification checks in parallel on Endform's remote infrastructure. Each check boots an existing Playwright test (reusing your `webServer`, `globalSetup`, and Playwright setup projects once) up to a checkpoint line, hands the live browser over to an autonomous verification agent to verify a natural-language goal, and reports a structured verdict (`pass`, `fail`, `inconclusive`, or `error`), findings, and replay URLs.
 
-No model configuration, API keys, or `playwright-intent` installation is required — `endform verify` uses Endform's managed default model out of the box (routed via Endform's proxy through Cloudflare AI Gateway / OpenAI). If the selected Playwright project configures `use.intent.model` (with credentials when using a gateway string model), your configured model takes precedence.
-
 ```bash
 npx endform@latest verify '{"checks":[{"goal":"Verify checkout total updates after applying discount code","testFileFilters":["tests/checkout.spec.ts:47"],"line":72}]}'
 npx endform@latest verify plan.json
