@@ -19,11 +19,9 @@ You can also call the skill directly with `/endform`.
 
 The plugin adds the remote Endform MCP server at `https://endform.dev/mcp`. Run `/mcp` in Claude Code and sign in with your Endform account. You choose all your organizations or a single one when you connect.
 
-Endform also has a local MCP server that can run suites and autonomous verification checks against your local checkout. See the [MCP server docs](https://endform.dev/docs/surfaces/mcp-server) to add it.
-
 ## Data and privacy
 
-Your agent may run the [Endform CLI from npm](https://www.npmjs.com/package/endform). The CLI sends the Playwright tests you select, what they need to run, and their results to Endform. The remote MCP server only uses data already in your Endform account. See our [privacy policy](https://endform.dev/privacy) for more details.
+Your agent may run the Endform CLI, the [`endform` package on npm](https://www.npmjs.com/package/endform). The CLI sends the Playwright tests you select, what they need to run, and their results to Endform. The remote MCP server only uses data already in your Endform account. See our [privacy policy](https://endform.dev/privacy) for more details.
 
 ## License
 
