@@ -19,4 +19,3 @@ npx endform@latest verify --config playwright.config.ts --organization-id <organ
   - `after` (optional): copy a literal snippet unique to one top-level expression statement or variable declaration in the test body. The agent takes over after that whole statement runs. Omit it to start before the first body statement.
   - `project` (optional): one exact Playwright project name to disambiguate matches.
 - Progress prints to stderr and the final structured JSON result (`verifyRunId`, `status`, `runUrl`, and per-check `verifyCheckId`, `title`, `hypothesis`, `instructions`, `checkUrl`, `verdict`, `summary`, `findings`) prints to stdout. The command exits 0 only when all checks pass.
-- With the local MCP server, use `verify_start`, `verify_status`, and `verify_stop`.
