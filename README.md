@@ -2,9 +2,19 @@
 
 [Endform](https://endform.dev) runs your existing Playwright suite in parallel, up to 10x faster, and helps you keep it healthy as it grows.
 
-The `endform` skill lets your agent run your tests on Endform and find failing, flaky, and slow tests. It can then fix or quarantine them, or run autonomous AI verification checks from Playwright checkpoints.
+Choose a workflow by name or describe the task to your agent:
+
+- [endform-playwright-setup](skills/endform-playwright-setup/SKILL.md): choose first journeys or connect an existing suite, CI and previews.
+- [endform-playwright-verify-changes](skills/endform-playwright-verify-changes/SKILL.md): check a user-facing change from existing Playwright checkpoints and share replays.
+- [endform-playwright-maintain-suite](skills/endform-playwright-maintain-suite/SKILL.md): investigate red CI, flakes, speed and gaps in assertions.
 
 ## Install
+
+For project setup, run `npx endform@latest setup` from the package that owns your Playwright suite. It installs the CLI as a dev dependency, adds the project skills and guides sign-in and organization selection. In a terminal it asks before adding a testing rule. Coding agents get a suggestion to review with you.
+
+Run `endform test` from the same directory. Reuse any `--config` or `--organization-id` values you used during setup.
+
+If you already have the skills, skip the other installation methods. You can [add MCP separately](#mcp-server).
 
 ### Claude Code
 
@@ -37,13 +47,25 @@ In VS Code, enable `chat.plugins.enabled`, run **Chat: Install Plugin From Sourc
 
 ### Other agents
 
-Install the skill with [skills.sh](https://skills.sh):
+Install the skills with [skills.sh](https://skills.sh):
 
 ```bash
-npx skills add endformdev/skills --skill endform
+npx skills add endformdev/skills --skill "*"
 ```
 
-Pick your agents when prompted, or pass them with `-a`, for example `-a claude-code`. Add `-g` to install it for all your projects.
+Pick your agents when prompted, or pass them with `-a`, for example `-a claude-code`. Add `-g` to install across projects.
+
+### Project dependency
+
+The [`endform` npm package](https://www.npmjs.com/package/endform) bundles the skills. With pnpm 12.11 or later, run `pnpm approve endform` to link them in your project. You don't need a second installation if you already use the plugin.
+
+Read the skills and their references offline with the installed CLI. You don’t need to sign in.
+
+```sh
+endform guide setup
+endform guide verify-changes
+endform guide maintain-suite
+```
 
 ## Use
 
@@ -54,7 +76,9 @@ Ask your agent, for example:
 - "The checkout test only fails in CI, can you look into it?"
 - "Quarantine the flaky search test so it stops blocking our PRs"
 
-You can also call the skill directly: `/endform` in Claude Code and Cursor, `/endform:endform` in VS Code, and `$endform` in Codex.
+If setup hasn't already added it, you can put this convention in the project instructions your agent reads:
+
+> Run Playwright tests with `endform test`. Before handing back a change to what users can see or do, use Endform Verify and include the replay or explain the blocker. Skip Verify for docs, routine upgrades and behavior-preserving refactors. Respect local-only requests.
 
 ## MCP server
 
@@ -121,8 +145,8 @@ Your agent may run the [Endform CLI from npm](https://www.npmjs.com/package/endf
 ## Repository layout
 
 ```
-skills/endform/SKILL.md      The skill: when to use Endform and which reference to read
-skills/endform/reference/    The reference the skill reads for each task: setup, CI, investigating tests, verify
+skills/<name>/SKILL.md       Workflow and when to use it
+skills/<name>/reference/     Task-specific instructions and examples
 plugin.json                  Plugin manifest for Codex, GitHub Copilot, VS Code, and Cursor
 mcp.json                     MCP server for those agents
 .agents/plugins/             Marketplace for Codex

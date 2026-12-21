@@ -3,11 +3,11 @@
   "name": "endform",
   "displayName": "Endform",
   "version": "0.1.0",
-  "description": "Run your Playwright suite on Endform, then find and fix failing, flaky, and slow tests or verify user flows in a remote browser.",
+  "description": "Set up Playwright on Endform, run suites, verify user-facing changes from existing checkpoints, and investigate failing, flaky or slow tests with replays.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Set up Endform and run our e2e tests",
-    "Which of our e2e tests are flaky?",
+    "Verify the changed checkout flow and show me the replay",
     "Fix the tests that failed in the last CI run"
   ],
   "author": {

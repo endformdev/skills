@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "endform",
-  "description": "Endform runs your existing Playwright suite in parallel, up to 10x faster, and helps you keep it healthy as it grows. This plugin lets your agent run your tests on Endform and find failing, flaky, and slow tests, then fix or quarantine them or verify user flows in a remote browser.",
+  "description": "Set up Playwright on Endform, run suites, verify user-facing changes from existing checkpoints, and investigate failing, flaky or slow tests with replays.",
   "author": {
     "name": "Endform",
     "url": "https://endform.dev"
@@ -21,14 +21,14 @@
     "com.openai": {
       "interface": {
         "displayName": "Endform",
-        "shortDescription": "Run and fix Playwright tests",
-        "longDescription": "Endform runs your existing Playwright suite in parallel, up to 10x faster, and helps you keep it healthy as it grows. This plugin lets your agent run your tests on Endform and find failing, flaky, and slow tests, then fix or quarantine them or verify user flows in a remote browser. It also adds the Endform MCP server, so your agent can query your test runs and debug failing tests.",
+        "shortDescription": "Set up, verify and maintain Playwright suites",
+        "longDescription": "Set up Playwright on Endform, run suites, verify user-facing changes from existing checkpoints, and investigate failing, flaky or slow tests with replays.",
         "developerName": "Endform",
         "category": "Developer Tools",
         "capabilities": ["Read", "Write"],
         "defaultPrompt": [
           "Set up Endform and run our e2e tests",
-          "Which of our e2e tests are flaky?",
+          "Verify the changed checkout flow and show me the replay",
           "Fix the tests that failed in the last CI run"
         ],
         "websiteURL": "https://endform.dev",
