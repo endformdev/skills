@@ -6,13 +6,19 @@ If setup suggests a testing rule, review the project instructions and imports. S
 
 For a requested first run, use the installed `endform test` from the same directory (for example `pnpm exec endform test`). Repeat the same `--config` path and `--organization-id` if specified during setup. If an older setup already started the suite, follow that run instead of starting another. Wait for the result and share the dashboard link.
 
-Check what setup actually installed. If an older version only ran tests, use the project package manager to add the missing `endform` dev dependency and update the lockfile. Install missing project skills with permission. Report any gaps.
+Check what setup actually installed. If an older version only ran tests, use the project package manager to add the missing `endform` dev dependency and update the lockfile. Ask before installing missing project skills, and name them. Report any gaps.
 
 ## Scope
 
 Check permission for project changes before setup. If a run is prohibited, confirm the CLI won't run the suite before proceeding. For a non-default suite, pair `npx endform@latest setup --config playwright.checkout.config.ts` with `pnpm exec endform test --config playwright.checkout.config.ts` when a run is requested. Use the actual config and package manager.
 
-For manual installation, add the dependency in the suite package (for example `npm install --save-dev endform`). If the skills aren't available, use `npx skills add endformdev/skills --skill "*"` at the project root and select the project's agent. Check its existing instructions before adding the convention from the setup skill. Don't overwrite team rules or grant permissions.
+For manual installation, add the dependency in the suite package (for example `npm install --save-dev endform`). If the skills aren't available, name all three skills in the command below, ask for permission to install them, and wait for a yes. Then run this command at the project root and select the project's agent:
+
+```bash
+npx skills add endformdev/skills --skill endform-playwright-setup endform-playwright-verify-changes endform-playwright-maintain-suite
+```
+
+Check the project's existing instructions before adding the convention from the setup skill. Don't overwrite team rules or grant permissions.
 
 For CI or previews alone, skip project setup. Use the project and config steps below, then follow the relevant integration instructions. An existing suite can run for the first time in CI.
 

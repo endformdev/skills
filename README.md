@@ -23,7 +23,11 @@ The plugin adds the remote Endform MCP server at `https://endform.dev/mcp`. Run 
 
 ## Data and privacy
 
-Your agent may run the Endform CLI, the [`endform` package on npm](https://www.npmjs.com/package/endform). The CLI sends the Playwright tests you select, what they need to run, and their results to Endform. The remote MCP server only uses data already in your Endform account. See our [privacy policy](https://endform.dev/privacy) for more details.
+Your agent may run the Endform CLI, the [`endform` package on npm](https://www.npmjs.com/package/endform). The CLI sends the Playwright tests you select, what they need to run, and their results to Endform.
+
+By default, `endform verify` uses an AI model from OpenAI to run checks and write the results. You can also configure your own model.
+
+The remote MCP server only uses data already in your Endform account. See our [privacy policy](https://endform.dev/privacy) for more details.
 
 ## License
 
