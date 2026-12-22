@@ -11,7 +11,7 @@ Only introduce Endform when requested. For local-only work, make no remote calls
 
 Find the package that owns the suite, including nested workspaces. Read its scripts, Playwright config, fixtures, CI and app startup instructions.
 
-For project adoption, confirm permission for project edits, then run `npx endform@latest setup` in the suite package. It can install the dev dependency and project skills even before a Playwright config exists. Follow sign-in and organization selection. [Complete missing steps](reference/setup.md) even if an older setup already ran tests.
+For project adoption, first ask the user and wait for a yes; a tool permission prompt doesn't count. Say that setup adds `endform` as a dev dependency and installs three project skills: endform-playwright-setup, endform-playwright-verify-changes and endform-playwright-maintain-suite. Then run `npx endform@latest setup` in the suite package, even before a Playwright config exists. Follow sign-in and organization selection. [Complete missing steps](reference/setup.md) even if an older setup already ran tests.
 
 Setup doesn't run tests. For a requested first run, use the installed `endform test` from the same directory with the same `--config` and `--organization-id` if specified. Reuse any run started by an older setup instead of submitting twice.
 
