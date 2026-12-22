@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "endform",
-  "description": "Set up Playwright on Endform, run suites, verify user-facing changes from existing checkpoints, and investigate failing, flaky or slow tests with replays.",
+  "description": "Set up Playwright end-to-end testing on Endform and run your suite in parallel, up to 10x faster. Verify user-facing changes with endform verify, replay test runs step by step, and fix failing, flaky and slow tests.",
   "author": {
     "name": "Endform",
     "url": "https://endform.dev"
@@ -22,7 +22,7 @@
       "interface": {
         "displayName": "Endform",
         "shortDescription": "Set up, verify and maintain Playwright suites",
-        "longDescription": "Set up Playwright on Endform, run suites, verify user-facing changes from existing checkpoints, and investigate failing, flaky or slow tests with replays.",
+        "longDescription": "Set up Playwright end-to-end testing on Endform, write your first tests, or run the suite you have in parallel, up to 10x faster. Verify user-facing changes with endform verify, replay test runs step by step, find out why tests are failing, flaky or slow, fix them, and quarantine flaky ones that block merges.\n\nAsk about pass rates, flaky tests and failed runs through the Endform MCP server. Sign in with your Endform account.",
         "developerName": "Endform",
         "category": "Developer Tools",
         "capabilities": ["Read", "Write"],
